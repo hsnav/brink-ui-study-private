@@ -752,4 +752,36 @@ footer .logo{display:inline-flex}
 .b-media .eq{margin-top:58px;height:34px}
 .album{width:68px;height:68px}
 </style>
+<style id="audit1">
+/* audit cycle 1: mobile bento, reveal, pad darkness, grain, laptop mute */
+body::before{opacity:.16}
+.reveal{transform:translateY(18px);filter:blur(2px);transition:opacity .55s var(--ease),transform .55s var(--ease),filter .55s var(--ease)}
+.pad{background:linear-gradient(160deg,#17181b,#0e0e10 55%,#131315)}
+.pad .wash{opacity:.5}
+.wash-l,.wash-r{width:90px}.wash-t{height:76px}.wash-b{height:84px}
+.screen{filter:saturate(.55) brightness(.82)}
+@media(max-width:900px){
+ .bento{grid-template-columns:1fr 1fr;grid-template-rows:auto;gap:10px}
+ .bento .cell{grid-area:auto!important;min-height:150px;padding:18px}
+ .bento .b-centre{grid-column:1/-1;min-height:300px}
+ .bento .b-key,.bento .b-media{grid-column:1/-1}
+ .cell .big{font-size:19px}
+ .whole{width:min(420px,88%)}
+}
+</style>
+<style id="audit2">
+/* audit cycle 2 */
+.whole{width:min(580px,88%)}
+.cell small{color:var(--mut)}
+.row{padding:30px 10px}
+.row .n{color:var(--faint)!important}
+.panel-wrap::before{opacity:.45}
+.free-word{letter-spacing:-.065em}
+.free-word span:last-child{transform:scale(.62);transform-origin:bottom left;margin-left:-.04em}
+@media(max-width:900px){.bento .cell.b-key,.bento .cell.b-media{grid-column:1/-1}}
+</style>
+<style id="audit3">
+.b-centre .whole{width:min(600px,90%)!important}
+@media(max-width:900px){.bento .cell.b-key,.bento .cell.b-media,.bento .cell.b-centre{grid-column:1/-1!important}}
+</style>
 </body></html>
